@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "skills": {
+    "earn-hunter": {
+      "source": "okx/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/earn-hunter/SKILL.md",
+      "computedHash": "fa06f0422d90870af45a9f776cc8a55834efb2a17a4d83b7cc9ea360137742e7"
+    },
+    "okx-cex-auth": {
+      "source": "okx/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/okx-cex-auth/SKILL.md",
+      "computedHash": "bf37cd2bd860e5837a2371e4e9fbca86bc648f21518965ff651c81981bbc5ee1"
+    },
+    "okx-cex-bot": {
+      "source": "okx/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/okx-cex-bot/SKILL.md",
+      "computedHash": "9619bdfe238a608c0611da4ab57ce48fba172925cbacb10131d15ea6405a400f"
+    },
+    "okx-cex-earn": {
+      "source": "okx/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/okx-cex-earn/SKILL.md",
+      "computedHash": "c5fe55a4f18255db3385073cd1050e9e482ea209b7087ae48646f0bb3bf8077a"
+    },
+    "okx-cex-market": {
+      "source": "okx/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/okx-cex-market/SKILL.md",
+      "computedHash": "99f958716195ced6b0fbcd774bc4311d6c0b5fe1acea20e5d5e0c964ab815d50"
+    },
+    "okx-cex-portfolio": {
+      "source": "okx/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/okx-cex-portfolio/SKILL.md",
+      "computedHash": "23044d3aa3de21b03f744425a67fc0dd1cd4b4492424ad9f94217c5e2ab26e54"
+    },
+    "okx-cex-skill-mp": {
+      "source": "okx/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/okx-cex-skill-mp/SKILL.md",
+      "computedHash": "6f8e44d741b9793f28e0323d9289ee45f9527ea2f5005ea753c368d1346e7551"
+    },
+    "okx-cex-smartmoney": {
+      "source": "okx/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/okx-cex-smartmoney/SKILL.md",
+      "computedHash": "358b6f9facdb47e289ac2b1f643b4eda45b8802558a1c650053dbe1010b88316"
+    },
+    "okx-cex-trade": {
+      "source": "okx/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/okx-cex-trade/SKILL.md",
+      "computedHash": "2aa01d43e6fef7cd9967be3bc07e11b9cc4eafaf64d94fb5e48fa9284bcf0172"
+    },
+    "okx-outcomes": {
+      "source": "okx/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/okx-outcomes/SKILL.md",
+      "computedHash": "0656ae1a06cb13e21f87e040c3f64d96a1da394950833f36221335ca1928b644"
+    },
+    "okx-sentiment-tracker": {
+      "source": "okx/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/okx-sentiment-tracker/SKILL.md",
+      "computedHash": "be583332f4b61ba6d0dde4072b3c39df3bc0b5fb6aa7385dd2b7ae9f6ead7935"
+    }
+  }
+}
